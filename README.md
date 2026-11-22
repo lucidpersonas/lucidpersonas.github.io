@@ -1,0 +1,1 @@
+This repository holds a short public guide, "White Gold Earrings: A Simple Guide," written for Lucid Persona. It explains what white gold is, how 10K and 14K compare, and how to choose and care for hoops and studs. The shop is at [lucidpersona.com](https://lucidpersona.com/).
